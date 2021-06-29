@@ -4,3 +4,5 @@ Multiplayer will be important part of game, and will come in two modes:
 3) Maybe team vs team mode that will be a mix of two.
 Somewhere in distant future maybe possibility to play on human side will be added, but that's tons of new content and original game needs to be finished first.
 In multiplayer time will be synchronous, meaning that in geoscape it will flow at speed of slowest-setting player, and will pause while any of players is having mission (need to think about it - maybe it can be optimized?). During this pause other players can still access all UI, manage bases etc.
+
+[<< Home](https://github.com/afwbkbc/ufoei/wiki)
