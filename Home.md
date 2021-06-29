@@ -9,3 +9,4 @@ This will be a game about aliens invading and trying to colonize Earth. Core gam
 
 [Gameplay](https://github.com/afwbkbc/ufoei/wiki/Gameplay)
 
+[Multiplayer](https://github.com/afwbkbc/ufoei/wiki/Multiplayer)
