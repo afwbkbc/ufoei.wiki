@@ -6,5 +6,6 @@ This will be a game about aliens invading and trying to colonize Earth. Core gam
 ### Pages
 
 [Plot](https://github.com/afwbkbc/ufoei/wiki/Plot)
+
 [Gameplay](https://github.com/afwbkbc/ufoei/wiki/Gameplay)
 
