@@ -1,4 +1,4 @@
-Multiplayer will be important part of game, and will come in two modes:
+Multiplayer will be important part of game, and will come in different modes:
 1) Cooperative mode - two or more players work together against humans, they can both terraform and can have shared victory, however, human strength will be amplified in correlation to number of players.
 2) Rivalry mode - only one player can win in the end, so victory condition will be not only to terraform planet but also to destroy other players. Human strength will remain normal.
 3) Maybe team vs team mode that will be a mix of two.
